@@ -1,0 +1,66 @@
+const products = {
+  1: {
+    id: 1,
+    name: "Wireless Headphones",
+    category: "Electronics",
+    price: 45000,
+    description: "Over-ear Bluetooth headphones with noise isolation and 30-hour battery life.",
+    image: "https://plus.unsplash.com/premium_photo-1679513691474-73102089c117?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D", 
+    // rating: 4.5,
+    // stock: 25,
+  },
+  2: {
+    id: 2,
+    name: "Smart Watch",
+    category: "Electronics",
+    price: 262000,
+    description: "Fitness tracker with heart-rate monitor, GPS and water resistance.",
+    image: "https://images.unsplash.com/photo-1660844817855-3ecc7ef21f12?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    // rating: 4.3,
+    // stock: 18,
+  },
+  3: {
+    id: 3,
+    name: "Running Sneakers",
+    category: "Fashion",
+    price: 38000,
+    description: "Lightweight, breathable sneakers built for daily runs and casual wear.",
+    image: "https://images.unsplash.com/photo-1709258228137-19a8c193be39?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    // rating: 4.6,
+    // stock: 40,
+  },
+  4: {
+    id: 4,
+    name: "Leather Backpack",
+    category: "Fashion",
+    price: 29500,
+    description: "Durable backpack with a laptop compartment and multiple pockets.",
+    image: "https://images.unsplash.com/photo-1622560480654-d96214fdc887?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    // rating: 4.4,
+    // stock: 30,
+  },
+  5: {
+    id: 5,
+    name: "Blender",
+    category: "Home & Kitchen",
+    price: 27000,
+    description: "1.5L powerful blender for smoothies, soups and sauces.",
+    image: "https://plus.unsplash.com/premium_photo-1718043036199-d98bef36af46?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    // rating: 4.2,
+    // stock: 15,
+  },
+  6: {
+    id: 6,
+    name: "Office Chair",
+    category: "Home & Kitchen",
+    price: 225000,
+    description: "Adjustable LED desk lamp with three brightness levels.",
+    image: "https://images.unsplash.com/photo-1748887521995-5c060533f313?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    // rating: 4.1,
+    // stock: 50,
+  },
+};
+
+export function getProducts(){
+    return Object.values(products)
+}
