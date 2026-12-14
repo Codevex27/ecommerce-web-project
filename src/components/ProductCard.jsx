@@ -10,6 +10,7 @@ export default function ProductCard({ product }) {
             />
             <div className="product-card-content">
                 <h3 className="product-card-name">{product.name}</h3>
+                <span className="product-card-category">{product.category}</span>
                 <p className="product-card-price">₦{product.price.toLocaleString()}</p>
                 <div className="product-card-actions">
                     <Link to={`/product/${product.id}`} className="btn btn-secondary">
