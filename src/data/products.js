@@ -35,7 +35,7 @@ const products = {
     category: "Fashion",
     price: 29500,
     description: "Durable backpack with a laptop compartment and multiple pockets.",
-    image: "https://images.unsplash.com/photo-1622560480654-d96214fdc887?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    image: "https://images.unsplash.com/photo-1681334922324-28815917c7e9?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     // rating: 4.4,
     // stock: 30,
   },
@@ -59,8 +59,73 @@ const products = {
     // rating: 4.1,
     // stock: 50,
   },
+    7: {
+    id: 7,
+    name: "Mechanical Keyboard",
+    category: "Electronics",
+    price: 35000,
+    description: "RGB backlit mechanical keyboard with tactile switches, ideal for gaming and typing.",
+    image: "https://images.unsplash.com/photo-1633315754878-b5a3b0ce64f7?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    rating: 4.7,
+    stock: 22,
+  },
+  8: {
+    id: 8,
+    name: "Wireless Mouse",
+    category: "Electronics",
+    price: 9800,
+    description: "Ergonomic wireless mouse with adjustable DPI and long battery life.",
+    image: "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    rating: 4.3,
+    stock: 60,
+  },
+  9: {
+    id: 9,
+    name: "Bluetooth Speaker",
+    category: "Electronics",
+    price: 21000,
+    description: "Portable waterproof speaker with deep bass and 12 hours of playtime.",
+    image: "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    rating: 4.4,
+    stock: 35,
+  },
+  10: {
+    id: 10,
+    name: "Laptop Stand",
+    category: "Electronics",
+    price: 14500,
+    description: "Foldable aluminum laptop stand that improves posture and airflow.",
+    image: "https://images.unsplash.com/photo-1663873148245-df991e1717ea?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    rating: 4.2,
+    stock: 28,
+  },
+   11: {
+    id: 11,
+    name: "Denim Jacket",
+    category: "Fashion",
+    price: 24000,
+    description: "Classic fit denim jacket made from soft, durable cotton.",
+    image: "https://media.istockphoto.com/id/475570206/photo/denim-jacket.jpg?s=612x612&w=is&k=20&c=e7LCNKDyFP32qIKkNWbxMspVIR6EhP3tUTCFeMycAeA=",
+    rating: 4.5,
+    stock: 20,
+  },
+  12: {
+    id: 12,
+    name: "Sunglasses",
+    category: "Fashion",
+    price: 8500,
+    description: "UV400 protection sunglasses with a lightweight, stylish frame.",
+    image: "https://images.unsplash.com/photo-1758552322632-ba288778c770?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    rating: 4.0,
+    stock: 75,
+  },
 };
 
+
 export function getProducts(){
-    return Object.values(products)
+    return Object.values(products);
+}
+
+export function getProductById(id){
+    return Object.values(products).find((p) => p.id === Number(id));
 }
