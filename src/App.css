@@ -422,6 +422,237 @@ body {
   text-decoration: underline;
 }
 
+.checkout-container {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 1.5rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.checkout-items {
+  flex: 2;
+  min-width: 0;
+}
+.checkout-section-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0 0 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+
+.checkout-item {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.checkout-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+/* image: left, fixed size */
+.checkout-item-image {
+  width: 90px;
+  height: 90px;
+  flex: 0 0 90px;
+  object-fit: contain;
+  background: #f3f4f6;
+  border-radius: 8px;
+}
+
+/* details: right next to the image, takes the free space */
+.checkout-item-details {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.checkout-item-name {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.checkout-item-price {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+/* controls: far right, stacked */
+.checkout-item-controls {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.6rem;
+}
+
+.checkout-item-total {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #4f46e5;
+}
+
+
+.btn-small {
+  padding: 0.3rem 0.8rem;
+  font-size: 0.8rem;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.quantity-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.quantity-btn {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  font-family: inherit;
+  font-weight: 600;
+  color: #4f46e5;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.quantity-btn:hover {
+  background: #eef2ff;
+  border-color: #4f46e5;
+}
+
+.quantity-btn:active {
+  background: #e0e7ff;
+}
+
+.quantity-value {
+  min-width: 24px;
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.checkout-summary {
+  flex: 1;
+  min-width: 220px;
+  position: sticky;
+  top: 80px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+.checkout-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.6rem 0;
+}
+
+.checkout-total-label {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #6b7280;
+}
+
+.checkout-total-value {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.checkout-total:last-of-type {
+  margin-top: 0.5rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  border-top: 1px solid #e5e7eb;
+  border-bottom: 3px solid #4f46e5;
+
+}
+
+.checkout-total-final {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #4f46e5;
+}
+
+.btn-block {
+  display: block;
+  width: 100%;
+  margin-top: 1rem;
+  text-align: center;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .checkout-container {
+    flex-direction: column;
+    align-items: start;
+  }
+
+  .checkout-items,
+  .checkout-summary {
+    flex: none;
+    width: 100%;
+  }
+
+  .checkout-summary {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .checkout-item {
+    flex-wrap: wrap;
+  }
+
+  .checkout-item-image {
+    width: 64px;
+    height: 64px;
+    flex: 0 0 64px;
+  }
+
+  /* image and details stay inline, controls drop to their own row */
+  .checkout-item-controls {
+    flex: 1 0 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  /* .checkout-summary {
+    display: grid;
+    grid-template-columns: 1fr;
+  } */
+}
+
+
 @media (max-width: 600px) {
   .auth-container {
     margin: 1rem auto;

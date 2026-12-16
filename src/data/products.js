@@ -105,7 +105,7 @@ const products = {
     category: "Fashion",
     price: 24000,
     description: "Classic fit denim jacket made from soft, durable cotton.",
-    image: "https://images.unsplash.com/photo-1535821768496-80f6b2bd573a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    image: "https://media.istockphoto.com/id/475570206/photo/denim-jacket.jpg?s=612x612&w=is&k=20&c=e7LCNKDyFP32qIKkNWbxMspVIR6EhP3tUTCFeMycAeA=",
     rating: 4.5,
     stock: 20,
   },
