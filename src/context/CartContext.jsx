@@ -1,11 +1,22 @@
-import { createContext, useState, useContext } from "react";
+import { createContext, useState, useContext, useEffect } from "react";
 import { getProductById } from "../data/products"
 
  
 const CartContext = createContext(null);
 
 export default function CartProvider({ children }) {
-    const [cartItems, setCartItems] = useState([]);
+    const [cartItems, setCartItems] = useState(() => {
+        try {
+            const saved = JSON.parse(localStorage.getItem("cart"));
+            return Array.isArray(saved) ? saved : [];
+        } catch {
+            return [];
+        }
+    });
+
+    useEffect(() => {
+        localStorage.setItem("cart", JSON.stringify(cartItems));
+    }, [cartItems]);
 
     function addToCart(productId) {
         const existing = cartItems.find((item) => item.id === productId);
@@ -25,7 +36,7 @@ export default function CartProvider({ children }) {
     }
 
     function removeFromCart(productId){
-        setCartItems(cartItems.filter((item) => item.id !== productId));
+        setCartItems((cartItems) => cartItems.filter((item) => item.id !== productId));
     }
 
     function updateQuantity(productId, quantity){
@@ -47,7 +58,7 @@ export default function CartProvider({ children }) {
     }
 
     function clearCart(){
-        setCartItems()
+        setCartItems([]);
     }
 
     return (
