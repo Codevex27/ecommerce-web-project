@@ -7,7 +7,7 @@ const products = {
     description: "Over-ear Bluetooth headphones with noise isolation and 30-hour battery life.",
     image: "https://plus.unsplash.com/premium_photo-1679513691474-73102089c117?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D", 
     rating: 4.5,
-    stock: 25,
+    stock: 500,
   },
   2: {
     id: 2,
@@ -17,7 +17,7 @@ const products = {
     description: "Fitness tracker with heart-rate monitor, GPS and water resistance.",
     image: "https://images.unsplash.com/photo-1660844817855-3ecc7ef21f12?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     rating: 4.3,
-    stock: 18,
+    stock: 500,
   },
   3: {
     id: 3,
@@ -27,7 +27,7 @@ const products = {
     description: "Lightweight, breathable sneakers built for daily runs and casual wear.",
     image: "https://images.unsplash.com/photo-1709258228137-19a8c193be39?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     rating: 4.6,
-    stock: 40,
+    stock: 400,
   },
   4: {
     id: 4,
@@ -37,7 +37,7 @@ const products = {
     description: "Durable backpack with a laptop compartment and multiple pockets.",
     image: "https://images.unsplash.com/photo-1681334922324-28815917c7e9?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     rating: 4.4,
-    stock: 30,
+    stock: 300,
   },
   5: {
     id: 5,
@@ -47,7 +47,7 @@ const products = {
     description: "1.5L powerful blender for smoothies, soups and sauces.",
     image: "https://plus.unsplash.com/premium_photo-1718043036199-d98bef36af46?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     rating: 4.2,
-    stock: 15,
+    stock: 150,
   },
   6: {
     id: 6,
@@ -57,7 +57,7 @@ const products = {
     description: "Adjustable LED desk lamp with three brightness levels.",
     image: "https://images.unsplash.com/photo-1748887521995-5c060533f313?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     rating: 4.1,
-    stock: 50,
+    stock: 250,
   },
     7: {
     id: 7,
@@ -67,7 +67,7 @@ const products = {
     description: "RGB backlit mechanical keyboard with tactile switches, ideal for gaming and typing.",
     image: "https://images.unsplash.com/photo-1633315754878-b5a3b0ce64f7?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     rating: 4.7,
-    stock: 22,
+    stock: 200,
   },
   8: {
     id: 8,
@@ -77,7 +77,7 @@ const products = {
     description: "Ergonomic wireless mouse with adjustable DPI and long battery life.",
     image: "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     rating: 4.3,
-    stock: 60,
+    stock: 600,
   },
   9: {
     id: 9,
@@ -87,7 +87,7 @@ const products = {
     description: "Portable waterproof speaker with deep bass and 12 hours of playtime.",
     image: "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     rating: 4.4,
-    stock: 35,
+    stock: 350,
   },
   10: {
     id: 10,
@@ -97,7 +97,7 @@ const products = {
     description: "Foldable aluminum laptop stand that improves posture and airflow.",
     image: "https://images.unsplash.com/photo-1663873148245-df991e1717ea?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     rating: 4.2,
-    stock: 28,
+    stock: 800,
   },
    11: {
     id: 11,
@@ -107,7 +107,7 @@ const products = {
     description: "Classic fit denim jacket made from soft, durable cotton.",
     image: "https://media.istockphoto.com/id/475570206/photo/denim-jacket.jpg?s=612x612&w=is&k=20&c=e7LCNKDyFP32qIKkNWbxMspVIR6EhP3tUTCFeMycAeA=",
     rating: 4.5,
-    stock: 20,
+    stock: 2000,
   },
   12: {
     id: 12,
@@ -117,7 +117,7 @@ const products = {
     description: "UV400 protection sunglasses with a lightweight, stylish frame.",
     image: "https://images.unsplash.com/photo-1758552322632-ba288778c770?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     rating: 4.0,
-    stock: 75,
+    stock: 2000,
   },
   13: {
     id: 13,
@@ -127,7 +127,7 @@ const products = {
     description: "4L air fryer that cooks crispy food with little or no oil, with digital controls.",
     image: "https://plus.unsplash.com/premium_photo-1711350621900-a5df0c68458e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     rating: 4.5,
-    stock: 20,
+    stock: 200,
   },
   14: {
     id: 14,
@@ -137,7 +137,7 @@ const products = {
     description: "1.8L electric rice cooker with a keep-warm function and a non-stick inner pot.",
     image: "https://images.unsplash.com/photo-1544233726-9f1d2b27be8b?w=400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     rating: 4.3,
-    stock: 32,
+    stock: 300,
   },
   15: {
     id: 15,
@@ -147,7 +147,7 @@ const products = {
     description: "20L microwave oven with 5 power levels, a defrost function and a digital timer.",
     image: "https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     rating: 4.4,
-    stock: 14,
+    stock: 140,
   },
   16: {
     id: 16,
@@ -157,7 +157,7 @@ const products = {
     description: "Stylish leather handbag with a zip closure, inner pockets and a detachable strap.",
     image: "https://images.unsplash.com/photo-1691480150204-66dd1eb77391?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     rating: 4.5,
-    stock: 24,
+    stock: 240,
   },
   17: {
     id: 17,
@@ -167,7 +167,7 @@ const products = {
     description: "Dual-band wireless router with fast speeds, strong coverage and easy setup for the whole home.",
     image: "https://images.unsplash.com/photo-1606904825846-647eb07f5be2?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     rating: 4.4,
-    stock: 26,
+    stock: 265,
   },
   18: {
     id: 18,
@@ -177,7 +177,7 @@ const products = {
     description: "10-inch tablet with a sharp display, 64GB storage and long battery life.",
     image: "https://images.unsplash.com/photo-1622531636820-5d727319e45d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     rating: 4.3,
-    stock: 19,
+    stock: 197,
   },
   19: {
     id: 19,
@@ -187,7 +187,7 @@ const products = {
     description: "True wireless earbuds with a charging case, clear sound and touch controls.",
     image: "https://images.unsplash.com/photo-1655560378428-7605bda51749?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     rating: 4.2,
-    stock: 70,
+    stock: 700,
   },
   20: {
     id: 20,
@@ -197,7 +197,7 @@ const products = {
     description: "High-capacity power bank with fast charging and two USB ports.",
     image: "https://images.unsplash.com/photo-1706275399524-813e89914e43?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     rating: 4.4,
-    stock: 80,
+    stock: 380,
   },
 };
 

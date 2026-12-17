@@ -10,8 +10,7 @@
 
 body {
   margin: 0;
-  font-family: "Montserrat", system-ui, sans-serif;
-  font-family: "Albert Sans", system-ui, sans-serif;
+  font-family: "Albert Sans", "Montserrat", system-ui, sans-serif;
   background: #f9fafb;
   color: #111827;
 }
@@ -23,9 +22,6 @@ textarea {
   font-family: inherit;
 }
 
-h1, h2, h3, .navbar-brand {
-  font-family: "Montserrat", system-ui, sans-serif;
-}
 
 /* ===== Navbar ===== */
 .navbar {
@@ -402,24 +398,33 @@ html {
 
 .filter-row {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   gap: 0.75rem;
 }
 
-.filter-row .search-input {
-  flex: 1;
-  min-width: 200px;
-  max-width: 400px;
+.filter-row .search-input,
+.filter-row .sort-select {
+  width: 100%;
 }
 
-.sort-select {
-  width: auto;
-  min-width: 180px;
-  cursor: pointer;
-}
+/* bigger screens: side by side */
+@media (min-width: 769px) {
+  .filter-row {
+    flex-direction: row;
+    align-items: center;
+  }
 
-.search-input {
-  max-width: 400px;
+  .filter-row .search-input {
+    flex: 1;
+    width: auto;
+    max-width: 480px;
+  }
+
+  .filter-row .sort-select {
+    flex: 0 0 220px;
+    width: 220px;
+    cursor: pointer;
+  }
 }
 
 .category-filters {
@@ -963,6 +968,47 @@ html {
   color: #1f2937;
 }
 
+.detail-quantity {
+  margin: 0 0 1.25rem;
+}
+
+.detail-quantity .form-label {
+  display: block;
+  margin-bottom: 0.4rem;
+}
+
+.quantity-input {
+  width: 64px;
+  height: 32px;
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 600;
+  /* font-family: inherit; */
+  color: #1f2937;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  -moz-appearance: textfield;
+}
+
+.quantity-input:focus {
+  outline: none;
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+}
+
+/* hide the browser's tiny up/down arrows */
+.quantity-input::-webkit-outer-spin-button,
+.quantity-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.stock-note {
+  margin: 0.4rem 0 0;
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
 .checkout-summary {
   flex: 1;
   min-width: 220px;
@@ -1045,7 +1091,7 @@ html {
 
 textarea.form-input {
   resize: vertical;
-  font-family: inherit;
+  /* font-family: inherit; */
 }
 
 .checkout-note {

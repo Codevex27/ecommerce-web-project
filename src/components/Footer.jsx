@@ -19,7 +19,7 @@ export default function Footer() {
                 <div className="footer-column">
                     <h4>Contact</h4>
                     <p>support@shopmore.com</p>
-                    <p>+234 800 000 0000</p>
+                    <p>+234 706 617 9687</p>
                     <p>Lagos, Nigeria</p>
                 </div>
             </div>

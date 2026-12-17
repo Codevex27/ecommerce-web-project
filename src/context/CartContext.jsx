@@ -27,26 +27,28 @@ export default function CartProvider({ children }) {
         return () => clearTimeout(timer);
     }, [toast]);
 
-    function addToCart(productId) {
-        const product = getProductById(productId);
-        setToast({ message: `${product ? product.name : "Item"} added to cart`, key: Date.now() });
-        setCartItems((prev) => {
-            const existing = prev.find((item) => item.id === productId);
+    function addToCart(productId, quantity = 1) {
+    const product = getProductById(productId);
+    const maxQty = product ? product.stock : Infinity;
 
-            if (existing) {
-                return prev.map((item) =>
-                    item.id === productId
-                        ? { ...item, quantity: item.quantity + 1 }
-                        : item
-                );
-            }
+    setToast({
+        message: `${quantity > 1 ? quantity + " × " : ""}${product ? product.name : "Item"} added to cart`,
+        key: Date.now(),
+    });
 
-            return [...prev, { id: productId, quantity: 1 }];
+    setCartItems((prev) => {
+        const existing = prev.find((item) => item.id === productId);
+
+        if (existing) {
+            return prev.map((item) =>
+                item.id === productId
+                    ? { ...item, quantity: Math.min(item.quantity + quantity, maxQty) }
+                    : item
+            );
+        }
+
+        return [...prev, { id: productId, quantity: Math.min(quantity, maxQty) }];
         });
-    }
-
-    function removeFromCart(productId) {
-        setCartItems((prev) => prev.filter((item) => item.id !== productId));
     }
 
     function updateQuantity(productId, quantity) {
@@ -55,11 +57,20 @@ export default function CartProvider({ children }) {
             return;
         }
 
+        const product = getProductById(productId);
+        const maxQty = Infinity;
+
         setCartItems((prev) =>
             prev.map((item) =>
-                item.id === productId ? { ...item, quantity } : item
+                item.id === productId
+                    ? { ...item, quantity: Math.min(quantity, maxQty) }
+                    : item
             )
         );
+    }
+
+    function removeFromCart(productId) {
+        setCartItems((prev) => prev.filter((item) => item.id !== productId));
     }
 
     function getCartItemsWithProduct() {
