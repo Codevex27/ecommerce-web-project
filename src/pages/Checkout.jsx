@@ -97,7 +97,17 @@ export default function Checkout() {
                                             >
                                                 −
                                             </button>
-                                            <span className="quantity-value">{item.quantity}</span>
+                                            <input
+                                                className="quantity-input"
+                                                type="number"
+                                                min="1"
+                                                max={item.product.stock}
+                                                value={item.quantity}
+                                                onChange={(e) => {
+                                                    const value = Number(e.target.value);
+                                                    if (value >= 1) updateQuantity(item.id, Math.floor(value));
+                                                }}
+                                            />
                                             <button
                                                 className="quantity-btn"
                                                 onClick={() => updateQuantity(item.id, item.quantity + 1)}
